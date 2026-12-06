@@ -1,9 +1,9 @@
 [
     {
-        "name": "plaster_brick_01",
+        "name": "aerial_grass_rock",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Plaster Brick 01",
+            "name": "Aerial Grass Rock",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -16,11 +16,35 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Plaster Brick 01",
+        "realname": "Aerial Grass Rock",
         "category": "Textures",
-        "date": 1796500798.2708242,
-        "size": "67689107",
-        "thumbnail": "Assets/plaster_brick_01/thumbnail.png",
+        "date": 1796587175.3616784,
+        "size": "77252926",
+        "thumbnail": "Assets/aerial_grass_rock/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "wood_inlaid_concrete",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Wood Inlaid Concrete",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Wood Inlaid Concrete",
+        "category": "Textures",
+        "date": 1796587177.871709,
+        "size": "76911851",
+        "thumbnail": "Assets/wood_inlaid_concrete/thumbnail.png",
         "description": ""
     },
     {
@@ -42,16 +66,16 @@
         "tags": "",
         "realname": "Ganges River Pebbles",
         "category": "Textures",
-        "date": 1796500797.7248151,
+        "date": 1796587176.182689,
         "size": "89651470",
         "thumbnail": "Assets/ganges_river_pebbles/thumbnail.png",
         "description": ""
     },
     {
-        "name": "aerial_grass_rock",
+        "name": "gray_rocks",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Aerial Grass Rock",
+            "name": "Gray Rocks",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -64,18 +88,18 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Aerial Grass Rock",
+        "realname": "Gray Rocks",
         "category": "Textures",
-        "date": 1796500796.7179945,
-        "size": "77252926",
-        "thumbnail": "Assets/aerial_grass_rock/thumbnail.png",
+        "date": 1796587176.2806902,
+        "size": "87870745",
+        "thumbnail": "Assets/gray_rocks/thumbnail.png",
         "description": ""
     },
     {
-        "name": "rock_face_03",
+        "name": "rock_wall_13",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Rock Face 03",
+            "name": "Rock Wall 13",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -88,35 +112,11 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Rock Face 03",
+        "realname": "Rock Wall 13",
         "category": "Textures",
-        "date": 1796500798.5948298,
-        "size": "80012346",
-        "thumbnail": "Assets/rock_face_03/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "corrugated_iron",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Corrugated Iron",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Corrugated Iron",
-        "category": "Textures",
-        "date": 1796500797.4768474,
-        "size": "73452309",
-        "thumbnail": "Assets/corrugated_iron/thumbnail.png",
+        "date": 1796587176.9256985,
+        "size": "69345245",
+        "thumbnail": "Assets/rock_wall_13/thumbnail.png",
         "description": ""
     },
     {
@@ -138,16 +138,16 @@
         "tags": "",
         "realname": "White Sandstone Blocks 02",
         "category": "Textures",
-        "date": 1796500799.7898498,
+        "date": 1796587177.786708,
         "size": "64878516",
         "thumbnail": "Assets/white_sandstone_blocks_02/thumbnail.png",
         "description": ""
     },
     {
-        "name": "rock_embedded_floor",
+        "name": "stone_tiles_02",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Rock Embedded Floor",
+            "name": "Stone Tiles 02",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -160,18 +160,18 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Rock Embedded Floor",
+        "realname": "Stone Tiles 02",
         "category": "Textures",
-        "date": 1796500798.4818277,
-        "size": "76749935",
-        "thumbnail": "Assets/rock_embedded_floor/thumbnail.png",
+        "date": 1796587177.6507065,
+        "size": "85014052",
+        "thumbnail": "Assets/stone_tiles_02/thumbnail.png",
         "description": ""
     },
     {
-        "name": "rock_wall_16",
+        "name": "corrugated_iron",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Rock Wall 16",
+            "name": "Corrugated Iron",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -184,11 +184,35 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Rock Wall 16",
+        "realname": "Corrugated Iron",
         "category": "Textures",
-        "date": 1796500798.8878348,
-        "size": "47214465",
-        "thumbnail": "Assets/rock_wall_16/thumbnail.png",
+        "date": 1796587175.9806864,
+        "size": "73452309",
+        "thumbnail": "Assets/corrugated_iron/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rough_plaster_broken",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rough Plaster Broken",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rough Plaster Broken",
+        "category": "Textures",
+        "date": 1796587177.3847036,
+        "size": "58627999",
+        "thumbnail": "Assets/rough_plaster_broken/thumbnail.png",
         "description": ""
     },
     {
@@ -210,16 +234,16 @@
         "tags": "",
         "realname": "Dry Riverbed Rock",
         "category": "Textures",
-        "date": 1796500797.5988238,
+        "date": 1796587176.0796876,
         "size": "87233309",
         "thumbnail": "Assets/dry_riverbed_rock/thumbnail.png",
         "description": ""
     },
     {
-        "name": "rocky_terrain",
+        "name": "red_brick_03",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Rocky Terrain",
+            "name": "Red Brick 03",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -232,18 +256,18 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Rocky Terrain",
+        "realname": "Red Brick 03",
         "category": "Textures",
-        "date": 1796500798.9868364,
-        "size": "70153524",
-        "thumbnail": "Assets/rocky_terrain/thumbnail.png",
+        "date": 1796587176.6736953,
+        "size": "71990197",
+        "thumbnail": "Assets/red_brick_03/thumbnail.png",
         "description": ""
     },
     {
-        "name": "rock_wall_15",
+        "name": "rock_face_03",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Rock Wall 15",
+            "name": "Rock Face 03",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -256,11 +280,11 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Rock Wall 15",
+        "realname": "Rock Face 03",
         "category": "Textures",
-        "date": 1796500798.8158336,
-        "size": "85376459",
-        "thumbnail": "Assets/rock_wall_15/thumbnail.png",
+        "date": 1796587176.8476977,
+        "size": "80012346",
+        "thumbnail": "Assets/rock_face_03/thumbnail.png",
         "description": ""
     },
     {
@@ -282,7 +306,7 @@
         "tags": "",
         "realname": "Concrete Wall 004",
         "category": "Textures",
-        "date": 1796500797.3748672,
+        "date": 1796587175.8996854,
         "size": "68241037",
         "thumbnail": "Assets/concrete_wall_004/thumbnail.png",
         "description": ""
@@ -306,417 +330,9 @@
         "tags": "",
         "realname": "Stacked Stone Wall",
         "category": "Textures",
-        "date": 1796500799.4898448,
+        "date": 1796587177.5577056,
         "size": "70223225",
         "thumbnail": "Assets/stacked_stone_wall/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "cliff_side",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Cliff Side",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Cliff Side",
-        "category": "Textures",
-        "date": 1796500796.9909415,
-        "size": "64792447",
-        "thumbnail": "Assets/cliff_side/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "rock_wall_13",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Rock Wall 13",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Rock Wall 13",
-        "category": "Textures",
-        "date": 1796500798.6948314,
-        "size": "69345245",
-        "thumbnail": "Assets/rock_wall_13/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "gray_rocks",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Gray Rocks",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Gray Rocks",
-        "category": "Textures",
-        "date": 1796500797.8498173,
-        "size": "87870745",
-        "thumbnail": "Assets/gray_rocks/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "aerial_rocks_02",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Aerial Rocks 02",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Aerial Rocks 02",
-        "category": "Textures",
-        "date": 1796500796.816975,
-        "size": "69835205",
-        "thumbnail": "Assets/aerial_rocks_02/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "concrete_wall_001",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Concrete Wall 001",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Concrete Wall 001",
-        "category": "Textures",
-        "date": 1796500797.2818851,
-        "size": "47496255",
-        "thumbnail": "Assets/concrete_wall_001/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "wood_inlaid_concrete",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Wood Inlaid Concrete",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Wood Inlaid Concrete",
-        "category": "Textures",
-        "date": 1796500799.8988516,
-        "size": "76911851",
-        "thumbnail": "Assets/wood_inlaid_concrete/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "rocky_terrain_03",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Rocky Terrain 03",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Rocky Terrain 03",
-        "category": "Textures",
-        "date": 1796500799.1228385,
-        "size": "97081335",
-        "thumbnail": "Assets/rocky_terrain_03/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "rough_plaster_broken",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Rough Plaster Broken",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Rough Plaster Broken",
-        "category": "Textures",
-        "date": 1796500799.268841,
-        "size": "58627999",
-        "thumbnail": "Assets/rough_plaster_broken/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "stone_wall",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Stone Wall",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Stone Wall",
-        "category": "Textures",
-        "date": 1796500799.6988482,
-        "size": "58565157",
-        "thumbnail": "Assets/stone_wall/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "box_profile_metal_sheet",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Box Profile Metal Sheet",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Box Profile Metal Sheet",
-        "category": "Textures",
-        "date": 1796500796.900959,
-        "size": "60187646",
-        "thumbnail": "Assets/box_profile_metal_sheet/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "roof_slates_03",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Roof Slates 03",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Roof Slates 03",
-        "category": "Textures",
-        "date": 1796500799.1878397,
-        "size": "42175479",
-        "thumbnail": "Assets/roof_slates_03/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "old_stone_wall_02",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Old Stone Wall 02",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Old Stone Wall 02",
-        "category": "Textures",
-        "date": 1796500798.1738226,
-        "size": "70238474",
-        "thumbnail": "Assets/old_stone_wall_02/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "red_brick_03",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Red Brick 03",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Red Brick 03",
-        "category": "Textures",
-        "date": 1796500798.372826,
-        "size": "71990197",
-        "thumbnail": "Assets/red_brick_03/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "herringbone_brick",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Herringbone Brick",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Herringbone Brick",
-        "category": "Textures",
-        "date": 1796500798.0668209,
-        "size": "79448855",
-        "thumbnail": "Assets/herringbone_brick/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "rustic_stone_wall_02",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Rustic Stone Wall 02",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Rustic Stone Wall 02",
-        "category": "Textures",
-        "date": 1796500799.3878431,
-        "size": "84497954",
-        "thumbnail": "Assets/rustic_stone_wall_02/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "coast_sand_rocks_02",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Coast Sand Rocks 02",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Coast Sand Rocks 02",
-        "category": "Textures",
-        "date": 1796500797.106919,
-        "size": "84611905",
-        "thumbnail": "Assets/coast_sand_rocks_02/thumbnail.png",
-        "description": ""
-    },
-    {
-        "name": "concrete_slab_wall",
-        "repo": "A3D-Blacksmith/BM-Mackerel",
-        "manifest": {
-            "name": "Concrete Slab Wall",
-            "creator": "Quixel",
-            "category": "Textures",
-            "filename": "Assets.zip",
-            "tags": "",
-            "website": "",
-            "powerplug": {
-                "mode": "textures",
-                "src": "textures"
-            }
-        },
-        "creator": "Quixel",
-        "tags": "",
-        "realname": "Concrete Slab Wall",
-        "category": "Textures",
-        "date": 1796500797.2138984,
-        "size": "76678530",
-        "thumbnail": "Assets/concrete_slab_wall/thumbnail.png",
         "description": ""
     },
     {
@@ -738,16 +354,16 @@
         "tags": "",
         "realname": "Grey Roof Tiles 02",
         "category": "Textures",
-        "date": 1796500797.953819,
+        "date": 1796587176.3566914,
         "size": "67170728",
         "thumbnail": "Assets/grey_roof_tiles_02/thumbnail.png",
         "description": ""
     },
     {
-        "name": "stone_tiles_02",
+        "name": "rocky_terrain",
         "repo": "A3D-Blacksmith/BM-Mackerel",
         "manifest": {
-            "name": "Stone Tiles 02",
+            "name": "Rocky Terrain",
             "creator": "Quixel",
             "category": "Textures",
             "filename": "Assets.zip",
@@ -760,11 +376,395 @@
         },
         "creator": "Quixel",
         "tags": "",
-        "realname": "Stone Tiles 02",
+        "realname": "Rocky Terrain",
         "category": "Textures",
-        "date": 1796500799.6118467,
-        "size": "85014052",
-        "thumbnail": "Assets/stone_tiles_02/thumbnail.png",
+        "date": 1796587177.153701,
+        "size": "70153524",
+        "thumbnail": "Assets/rocky_terrain/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "old_stone_wall_02",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Old Stone Wall 02",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Old Stone Wall 02",
+        "category": "Textures",
+        "date": 1796587176.5186934,
+        "size": "70238474",
+        "thumbnail": "Assets/old_stone_wall_02/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "concrete_slab_wall",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Concrete Slab Wall",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Concrete Slab Wall",
+        "category": "Textures",
+        "date": 1796587175.7706838,
+        "size": "76678530",
+        "thumbnail": "Assets/concrete_slab_wall/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rock_wall_16",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rock Wall 16",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rock Wall 16",
+        "category": "Textures",
+        "date": 1796587177.0767002,
+        "size": "47214465",
+        "thumbnail": "Assets/rock_wall_16/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "herringbone_brick",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Herringbone Brick",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Herringbone Brick",
+        "category": "Textures",
+        "date": 1796587176.4406924,
+        "size": "79448855",
+        "thumbnail": "Assets/herringbone_brick/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rock_wall_15",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rock Wall 15",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rock Wall 15",
+        "category": "Textures",
+        "date": 1796587177.0216997,
+        "size": "85376459",
+        "thumbnail": "Assets/rock_wall_15/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "plaster_brick_01",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Plaster Brick 01",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Plaster Brick 01",
+        "category": "Textures",
+        "date": 1796587176.5946944,
+        "size": "67689107",
+        "thumbnail": "Assets/plaster_brick_01/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rock_embedded_floor",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rock Embedded Floor",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rock Embedded Floor",
+        "category": "Textures",
+        "date": 1796587176.7596965,
+        "size": "76749935",
+        "thumbnail": "Assets/rock_embedded_floor/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rustic_stone_wall_02",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rustic Stone Wall 02",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rustic Stone Wall 02",
+        "category": "Textures",
+        "date": 1796587177.4797046,
+        "size": "84497954",
+        "thumbnail": "Assets/rustic_stone_wall_02/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "stone_wall",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Stone Wall",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Stone Wall",
+        "category": "Textures",
+        "date": 1796587177.7167072,
+        "size": "58565157",
+        "thumbnail": "Assets/stone_wall/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "roof_slates_03",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Roof Slates 03",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Roof Slates 03",
+        "category": "Textures",
+        "date": 1796587177.3197029,
+        "size": "42175479",
+        "thumbnail": "Assets/roof_slates_03/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "cliff_side",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Cliff Side",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Cliff Side",
+        "category": "Textures",
+        "date": 1796587175.5886812,
+        "size": "64792447",
+        "thumbnail": "Assets/cliff_side/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "rocky_terrain_03",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Rocky Terrain 03",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Rocky Terrain 03",
+        "category": "Textures",
+        "date": 1796587177.2677023,
+        "size": "97081335",
+        "thumbnail": "Assets/rocky_terrain_03/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "concrete_wall_001",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Concrete Wall 001",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Concrete Wall 001",
+        "category": "Textures",
+        "date": 1796587175.8246844,
+        "size": "47496255",
+        "thumbnail": "Assets/concrete_wall_001/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "box_profile_metal_sheet",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Box Profile Metal Sheet",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Box Profile Metal Sheet",
+        "category": "Textures",
+        "date": 1796587175.5156803,
+        "size": "60187646",
+        "thumbnail": "Assets/box_profile_metal_sheet/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "aerial_rocks_02",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Aerial Rocks 02",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Aerial Rocks 02",
+        "category": "Textures",
+        "date": 1796587175.4456794,
+        "size": "69835205",
+        "thumbnail": "Assets/aerial_rocks_02/thumbnail.png",
+        "description": ""
+    },
+    {
+        "name": "coast_sand_rocks_02",
+        "repo": "A3D-Blacksmith/BM-Mackerel",
+        "manifest": {
+            "name": "Coast Sand Rocks 02",
+            "creator": "Quixel",
+            "category": "Textures",
+            "filename": "Assets.zip",
+            "tags": "",
+            "website": "",
+            "powerplug": {
+                "mode": "textures",
+                "src": "textures"
+            }
+        },
+        "creator": "Quixel",
+        "tags": "",
+        "realname": "Coast Sand Rocks 02",
+        "category": "Textures",
+        "date": 1796587175.6816826,
+        "size": "84611905",
+        "thumbnail": "Assets/coast_sand_rocks_02/thumbnail.png",
         "description": ""
     }
 ]
